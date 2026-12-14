@@ -6,6 +6,8 @@
 
 ![Onboarding funnel](images/01_funnel.png)
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## The answer in one paragraph
 
 Only **54.7%** of 3,000 sign-ups make a first payment, and about **half of paying users leave after month one**. Users who pay a bill in their first month stay at **61.5% vs 41.7%**, and the top survey complaint is forgetting bill due dates (27.5%). Of 8 ideas, **bill reminders & AutoPay** scores highest on RICE (1,013 vs 550 next). A 4,000-user pilot lifted bill payment from **19.05% to 23.40%** (p = 0.0008). The business case pays back in **month 7** with a **58.9%** first-year ROI. The launch is behind: **6 of 20 tasks are late**, led by AutoPay integration, so the plan is to launch reminders first if partner-bank approval slips.
