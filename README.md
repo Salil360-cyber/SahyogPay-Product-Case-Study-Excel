@@ -80,7 +80,7 @@ BUILD_GUIDE.md                        step-by-step build, part by part
 
 1. Open `data/SahyogPay_Raw_Data.xlsx` and save a copy.
 2. Follow [BUILD_GUIDE.md](BUILD_GUIDE.md) part by part and compare each result with the checks.
-3. Open `excel/SahyogPay_Solved_Reference.xlsx` only to compare formulas. It was built with INDEX-MATCH so it also works in older Excel; XLOOKUP gives the same results.
+3. Open `excel/SahyogPay_Solved_Reference.xlsx` only to compare formulas. The PivotTables, slicer and VBA button named above are steps in BUILD_GUIDE.md that you build yourself in Excel; the reference file has the formulas and charts only. It was built with INDEX-MATCH so it also works in older Excel; XLOOKUP gives the same results.
 
 ## Tools
 
